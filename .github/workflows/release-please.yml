@@ -40,6 +40,16 @@ jobs:
                   .github/scripts/authors-notes.sh "$GITHUB_REPOSITORY" < notes.md > notes-authors.md
                   gh release edit "$TAG" --repo "$GITHUB_REPOSITORY" --notes-file notes-authors.md
 
+            # GitHub marks the newest release as latest, even a 0.2.x cut after a 0.3.0:
+            # give it back to the highest stable version.
+            - name: Latest release
+              if: ${{ steps.release.outputs.release_created }}
+              env:
+                  GH_TOKEN: ${{ github.token }}
+              run: |
+                  latest=$(gh release list --repo "$GITHUB_REPOSITORY" --exclude-drafts --exclude-pre-releases --limit 100 --json tagName --jq '.[].tagName' | sort -V | tail -1)
+                  gh release edit "$latest" --repo "$GITHUB_REPOSITORY" --latest
+
             # release-please rewrites the description on every push, so annotate on every run.
             - name: PR authors in the release PR
               env:
