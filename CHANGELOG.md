@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.3.0](https://github.com/MaxVzl/release-please-test/compare/v0.2.2...v0.3.0) (2026-12-14)
+
+
+### Features
+
+* add see-you file ([#16](https://github.com/MaxVzl/release-please-test/issues/16)) ([985eb34](https://github.com/MaxVzl/release-please-test/commit/985eb34263792c9d671abc65b6fd2c29fab86265))
+* add welcome file ([#24](https://github.com/MaxVzl/release-please-test/issues/24)) ([985eb34](https://github.com/MaxVzl/release-please-test/commit/985eb34263792c9d671abc65b6fd2c29fab86265))
+
+
+### Bug Fixes
+
+* add punctuation to see-you ([#19](https://github.com/MaxVzl/release-please-test/issues/19)) ([985eb34](https://github.com/MaxVzl/release-please-test/commit/985eb34263792c9d671abc65b6fd2c29fab86265))
+
 ## [0.3.0-beta.1](https://github.com/MaxVzl/release-please-test/compare/v0.3.0-alpha.3...v0.3.0-beta.1) (2026-12-14)
 
 
