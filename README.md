@@ -78,16 +78,16 @@ Pour continuer à corriger une ancienne version pendant que `main` avance, on ut
 
 ### 1. Créer la branche
 
-Depuis le tag de la dernière version de la ligne, par exemple `v0.2.2` :
+Les branches `*.x` ont les mêmes protections que `main` (PR squashée, check `test`, pas de force-push ni de suppression) : seule la création se fait par un push direct, depuis le tag de la dernière version de la ligne, par exemple `v0.2.2` :
 
 ```sh
-git switch -c 0.2.x v0.2.2
-git checkout origin/main -- .github/workflows/release-please.yml
+git push origin v0.2.2:refs/heads/0.2.x
 ```
 
-Dans `release-please-config.json`, ajouter `"versioning": "always-bump-patch"` : même un `feat:` donne alors une 0.2.x, jamais une 0.3.0 qui existe déjà. Commiter en `chore:` et pousser directement la branche.
+Puis une PR `chore:` vers `0.2.x` qui :
 
-Il faut reprendre le workflow de `main`, car GitHub lance celui de la branche poussée, et celui d'un vieux tag ne connaît pas forcément `*.x`.
+- reprend le workflow de `main` (`git checkout origin/main -- .github/workflows/release-please.yml`), car GitHub lance celui de la branche poussée, et celui d'un vieux tag ne connaît pas forcément `*.x` ;
+- ajoute `"versioning": "always-bump-patch"` dans `release-please-config.json` : même un `feat:` donne alors une 0.2.x, jamais une 0.3.0 qui existe déjà.
 
 ### 2. Sortir un correctif
 
@@ -105,5 +105,5 @@ git commit --amend -m "fix: ..." -m "Reporté de la 0.2.x (#31)."
 
 ### À savoir
 
-- GitHub marque comme « Latest » la release la plus récente : l'étape « Latest release » du workflow le remet sur la version stable la plus haute après chaque release. Une modification du workflow doit donc aussi être reportée sur les branches `*.x` encore maintenues.
+- GitHub marque comme « Latest » la release la plus récente : l'étape « Latest release » du workflow le remet sur la version stable la plus haute après chaque release. Une modification du workflow doit donc aussi être reportée, par PR, sur les branches `*.x` encore maintenues.
 - Les changelogs divergent : celui de `0.2.x` liste la 0.2.3, celui de `main` non.
