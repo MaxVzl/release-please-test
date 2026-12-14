@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.2](https://github.com/MaxVzl/release-please-test/compare/v0.1.1...v0.1.2) (2026-12-14)
+
+
+### Bug Fixes
+
+* add comma after hello ([#8](https://github.com/MaxVzl/release-please-test/issues/8)) ([5baacde](https://github.com/MaxVzl/release-please-test/commit/5baacde6511f9a3e3ed5dfd10cc9144d0a2aec81))
+
 ## [0.1.1](https://github.com/MaxVzl/release-please-test/compare/v0.1.0...v0.1.1) (2026-12-14)
 
 
