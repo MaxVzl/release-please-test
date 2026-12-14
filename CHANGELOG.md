@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.1](https://github.com/MaxVzl/release-please-test/compare/v0.3.0...v0.3.1) (2026-12-14)
+
+
+### Bug Fixes
+
+* put hello on a single line ([#34](https://github.com/MaxVzl/release-please-test/issues/34)) ([cbca882](https://github.com/MaxVzl/release-please-test/commit/cbca8824dac381332335f8fe8758b8fe0a85d8f5))
+
 ## [0.3.0](https://github.com/MaxVzl/release-please-test/compare/v0.2.2...v0.3.0) (2026-12-14)
 
 
