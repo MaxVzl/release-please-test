@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.0-alpha.1](https://github.com/MaxVzl/release-please-test/compare/v0.2.1...v0.3.0-alpha.1) (2026-12-14)
+
+
+### Features
+
+* add see-you file ([#16](https://github.com/MaxVzl/release-please-test/issues/16)) ([98050ea](https://github.com/MaxVzl/release-please-test/commit/98050ea7a716f2b2c4adeacb01090f67228c25e3))
+
 ## [0.2.1](https://github.com/MaxVzl/release-please-test/compare/v0.2.0...v0.2.1) (2026-12-14)
 
 
