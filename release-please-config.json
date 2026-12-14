@@ -9,7 +9,8 @@
             "initial-version": "0.1.0",
             "versioning": "prerelease",
             "prerelease": true,
-            "prerelease-type": "alpha"
+            "prerelease-type": "beta",
+            "release-as": "0.3.0-beta.1"
         }
     }
 }
