@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.0-alpha.2](https://github.com/MaxVzl/release-please-test/compare/v0.3.0-alpha.1...v0.3.0-alpha.2) (2026-12-14)
+
+
+### Bug Fixes
+
+* add punctuation to see-you ([#19](https://github.com/MaxVzl/release-please-test/issues/19)) ([70a987e](https://github.com/MaxVzl/release-please-test/commit/70a987e9fe16c31dd99e61b17a558016417bb967))
+
 ## [0.3.0-alpha.1](https://github.com/MaxVzl/release-please-test/compare/v0.2.1...v0.3.0-alpha.1) (2026-12-14)
 
 
