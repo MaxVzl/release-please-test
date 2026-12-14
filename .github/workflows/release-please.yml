@@ -2,10 +2,10 @@ name: release-please
 
 on:
     push:
-        branches: [main]
+        branches: [main, next]
 
 concurrency:
-    group: release-please
+    group: release-please-${{ github.ref_name }}
     cancel-in-progress: false
 
 permissions:
@@ -24,6 +24,7 @@ jobs:
               with:
                   config-file: release-please-config.json
                   manifest-file: .release-please-manifest.json
+                  target-branch: ${{ github.ref_name }}
 
             - uses: actions/checkout@v7
 
@@ -44,7 +45,7 @@ jobs:
               env:
                   GH_TOKEN: ${{ github.token }}
               run: |
-                  pr=$(gh pr list --repo "$GITHUB_REPOSITORY" --state open --label 'autorelease: pending' --json number --jq '.[0].number // empty')
+                  pr=$(gh pr list --repo "$GITHUB_REPOSITORY" --state open --base "$GITHUB_REF_NAME" --label 'autorelease: pending' --json number --jq '.[0].number // empty')
                   [ -n "$pr" ] || exit 0
                   gh pr view "$pr" --repo "$GITHUB_REPOSITORY" --json body --jq .body > body.md
                   .github/scripts/authors-notes.sh "$GITHUB_REPOSITORY" < body.md > body-authors.md
