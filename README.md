@@ -71,3 +71,39 @@ Ne pas y remettre les fix déjà sortis en stable pendant le cycle. Merger sans 
 ### 6. Fermer le cycle
 
 Supprimer les branches `next` et `release-please--branches--next`. Les tags et les releases alpha et beta restent sur GitHub.
+
+## Versions de maintenance (0.2.x, 0.3.x…)
+
+Pour continuer à corriger une ancienne version pendant que `main` avance, on utilise une branche `X.Y.x`. Le workflow release-please tourne sur toutes les branches `*.x`.
+
+### 1. Créer la branche
+
+Depuis le tag de la dernière version de la ligne, par exemple `v0.2.2` :
+
+```sh
+git switch -c 0.2.x v0.2.2
+git checkout origin/main -- .github/workflows/release-please.yml
+```
+
+Dans `release-please-config.json`, ajouter `"versioning": "always-bump-patch"` : même un `feat:` donne alors une 0.2.x, jamais une 0.3.0 qui existe déjà. Commiter en `chore:` et pousser directement la branche.
+
+Il faut reprendre le workflow de `main`, car GitHub lance celui de la branche poussée, et celui d'un vieux tag ne connaît pas forcément `*.x`.
+
+### 2. Sortir un correctif
+
+Une PR `fix:` vers `0.2.x` donne une PR de release `0.2.3`. release-please repart du dernier tag présent dans l'historique de la branche et ignore les versions de `main`.
+
+### 3. Reporter le correctif sur `main`
+
+Cherry-pick du commit dans une PR vers `main`, en retirant le `(#xx)` de la PR d'origine du message, sinon le changelog pointe vers la mauvaise PR :
+
+```sh
+git switch -c fix/xxx origin/main
+git cherry-pick <sha>
+git commit --amend -m "fix: ..." -m "Reporté de la 0.2.x (#31)."
+```
+
+### À savoir
+
+- GitHub marque comme « Latest » la release la plus récente : l'étape « Latest release » du workflow le remet sur la version stable la plus haute après chaque release. Une modification du workflow doit donc aussi être reportée sur les branches `*.x` encore maintenues.
+- Les changelogs divergent : celui de `0.2.x` liste la 0.2.3, celui de `main` non.
