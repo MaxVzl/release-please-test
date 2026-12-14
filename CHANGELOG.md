@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.4](https://github.com/MaxVzl/release-please-test/compare/v0.2.3...v0.2.4) (2026-12-14)
+
+
+### Bug Fixes
+
+* capitalize world in goodbye ([#36](https://github.com/MaxVzl/release-please-test/issues/36)) ([0fced04](https://github.com/MaxVzl/release-please-test/commit/0fced04d0065c11d2db498a68243bb975301189d))
+
 ## [0.2.3](https://github.com/MaxVzl/release-please-test/compare/v0.2.2...v0.2.3) (2026-12-14)
 
 
