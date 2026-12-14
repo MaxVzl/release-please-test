@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.2](https://github.com/MaxVzl/release-please-test/compare/v0.2.1...v0.2.2) (2026-12-14)
+
+
+### Bug Fixes
+
+* say goodbye to the world ([#21](https://github.com/MaxVzl/release-please-test/issues/21)) ([6a7799b](https://github.com/MaxVzl/release-please-test/commit/6a7799b8637348f8c70a10a44f4b220247169262))
+
 ## [0.2.1](https://github.com/MaxVzl/release-please-test/compare/v0.2.0...v0.2.1) (2026-12-14)
 
 
