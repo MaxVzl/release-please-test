@@ -2,7 +2,7 @@ name: release-please
 
 on:
     push:
-        branches: [main, next]
+        branches: [main, next, '*.x']
 
 concurrency:
     group: release-please-${{ github.ref_name }}
