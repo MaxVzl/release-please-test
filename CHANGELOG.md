@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.0-beta.1](https://github.com/MaxVzl/release-please-test/compare/v0.3.0-alpha.3...v0.3.0-beta.1) (2026-12-14)
+
+
+### Features
+
+* add welcome file ([#24](https://github.com/MaxVzl/release-please-test/issues/24)) ([9398162](https://github.com/MaxVzl/release-please-test/commit/9398162d880ecaf67ec3deb37d1e6e63de5b698d))
+
 ## [0.3.0-alpha.3](https://github.com/MaxVzl/release-please-test/compare/v0.3.0-alpha.2...v0.3.0-alpha.3) (2026-12-14)
 
 
