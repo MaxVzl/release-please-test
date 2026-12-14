@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.1](https://github.com/MaxVzl/release-please-test/compare/v0.1.0...v0.1.1) (2026-12-14)
+
+
+### Bug Fixes
+
+* add punctuation to hello ([#6](https://github.com/MaxVzl/release-please-test/issues/6)) ([80110e0](https://github.com/MaxVzl/release-please-test/commit/80110e0ef1db9be13f3efdb70b27d64e2e9738c6))
+
 ## 0.1.0 (2026-12-14)
 
 
