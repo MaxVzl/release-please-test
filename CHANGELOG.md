@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.0-alpha.3](https://github.com/MaxVzl/release-please-test/compare/v0.3.0-alpha.2...v0.3.0-alpha.3) (2026-12-14)
+
+
+### Bug Fixes
+
+* say goodbye to the world ([#21](https://github.com/MaxVzl/release-please-test/issues/21)) ([6a7799b](https://github.com/MaxVzl/release-please-test/commit/6a7799b8637348f8c70a10a44f4b220247169262))
+
 ## [0.3.0-alpha.2](https://github.com/MaxVzl/release-please-test/compare/v0.3.0-alpha.1...v0.3.0-alpha.2) (2026-12-14)
 
 
