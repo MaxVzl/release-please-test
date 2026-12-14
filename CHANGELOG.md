@@ -1,5 +1,33 @@
 # Changelog
 
+## [0.3.0-beta.1](https://github.com/MaxVzl/release-please-test/compare/v0.3.0-alpha.3...v0.3.0-beta.1) (2026-12-14)
+
+
+### Features
+
+* add welcome file ([#24](https://github.com/MaxVzl/release-please-test/issues/24)) ([9398162](https://github.com/MaxVzl/release-please-test/commit/9398162d880ecaf67ec3deb37d1e6e63de5b698d))
+
+## [0.3.0-alpha.3](https://github.com/MaxVzl/release-please-test/compare/v0.3.0-alpha.2...v0.3.0-alpha.3) (2026-12-14)
+
+
+### Bug Fixes
+
+* say goodbye to the world ([#21](https://github.com/MaxVzl/release-please-test/issues/21)) ([6a7799b](https://github.com/MaxVzl/release-please-test/commit/6a7799b8637348f8c70a10a44f4b220247169262))
+
+## [0.3.0-alpha.2](https://github.com/MaxVzl/release-please-test/compare/v0.3.0-alpha.1...v0.3.0-alpha.2) (2026-12-14)
+
+
+### Bug Fixes
+
+* add punctuation to see-you ([#19](https://github.com/MaxVzl/release-please-test/issues/19)) ([70a987e](https://github.com/MaxVzl/release-please-test/commit/70a987e9fe16c31dd99e61b17a558016417bb967))
+
+## [0.3.0-alpha.1](https://github.com/MaxVzl/release-please-test/compare/v0.2.1...v0.3.0-alpha.1) (2026-12-14)
+
+
+### Features
+
+* add see-you file ([#16](https://github.com/MaxVzl/release-please-test/issues/16)) ([98050ea](https://github.com/MaxVzl/release-please-test/commit/98050ea7a716f2b2c4adeacb01090f67228c25e3))
+
 ## [0.2.2](https://github.com/MaxVzl/release-please-test/compare/v0.2.1...v0.2.2) (2026-12-14)
 
 
