@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.1](https://github.com/MaxVzl/release-please-test/compare/v0.2.0...v0.2.1) (2026-12-14)
+
+
+### Bug Fixes
+
+* add punctuation to goodbye ([#12](https://github.com/MaxVzl/release-please-test/issues/12)) ([f63a049](https://github.com/MaxVzl/release-please-test/commit/f63a049834ca3dea5a1ded78c2f7441e68ec638a))
+
 ## [0.2.0](https://github.com/MaxVzl/release-please-test/compare/v0.1.2...v0.2.0) (2026-12-14)
 
 
