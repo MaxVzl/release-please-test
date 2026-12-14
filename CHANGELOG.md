@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.0](https://github.com/MaxVzl/release-please-test/compare/v0.1.2...v0.2.0) (2026-12-14)
+
+
+### Features
+
+* add goodbye file ([#10](https://github.com/MaxVzl/release-please-test/issues/10)) ([8929f45](https://github.com/MaxVzl/release-please-test/commit/8929f452744cba60a15a1ca9544e8b1979ac22b3))
+
 ## [0.1.2](https://github.com/MaxVzl/release-please-test/compare/v0.1.1...v0.1.2) (2026-12-14)
 
 
